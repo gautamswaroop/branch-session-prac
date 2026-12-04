@@ -24,6 +24,7 @@ public class BranchSessionPracApplication {
 		for(Map.entry<Character, Integer> entry: hm.entrySet()) {
 			System.out.println(entry.getKey() + " -> " + entry.getValue());
 		}
+                float y = 5.245;
 		SpringApplication.run(BranchSessionPracApplication.class, args);
 	}
 
