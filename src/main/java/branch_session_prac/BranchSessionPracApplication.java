@@ -10,6 +10,20 @@ public class BranchSessionPracApplication {
 
                 String name = "Er. Gautam Swaroop";
                 System.out.println(name);
+
+		        HashMap<Character, Integer> hm = new HashMap<>();
+		for(Character ch: hm.toCharArray()) {
+			if(hm.containsKey(ch)) {
+				hm.put(ch, hm.get(ch) + 1);
+			}
+			else {
+				hm.put(ch, 1);
+			}
+		}
+
+		for(Map.entry<Character, Integer> entry: hm.entrySet()) {
+			System.out.println(entry.getKey() + " -> " + entry.getValue());
+		}
 		SpringApplication.run(BranchSessionPracApplication.class, args);
 	}
 
