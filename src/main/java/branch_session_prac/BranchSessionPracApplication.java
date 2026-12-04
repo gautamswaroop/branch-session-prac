@@ -10,6 +10,7 @@ public class BranchSessionPracApplication {
 
                 String name = "Er. Gautam Swaroop";
                 System.out.println(name);
+		Char c = 'c';
 		SpringApplication.run(BranchSessionPracApplication.class, args);
 	}
 
